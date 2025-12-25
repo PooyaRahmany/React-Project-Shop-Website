@@ -1,0 +1,40 @@
+.father {
+  display: flex;
+  flex-direction: column;
+}
+.son {
+  text-align: right;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  margin-left: auto;
+  padding-right: 20px;
+  margin-bottom: 1rem;
+  justify-content: space-between;
+  width: 400px;
+}
+.son span {
+  font-size: 1rem;
+  font-weight: 400;
+  text-align: right;
+}
+.p1 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  text-align: right;
+  padding-right: 20px;
+}
+.father img {
+    width: 400px ;
+    height: 300px ;
+    border-radius: 7px ;
+    background-size: cover ;
+    margin: 2rem  auto;
+}
+.p2 {
+    font-size: 1.1rem ;
+    font-weight: 400 ;
+    line-height: 1.7;
+    text-align: right ;
+    padding: 0 20% ;
+}

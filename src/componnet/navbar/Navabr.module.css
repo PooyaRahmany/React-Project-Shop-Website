@@ -1,0 +1,19 @@
+.NavbarWrapper {
+    width: 100% ;
+    background-color: #fff;
+    margin: 0 auto 20px ;
+    padding: 0;
+    display: flex ;
+    flex-direction: row-reverse;
+    gap: 50px ;
+    align-items: center ;
+    box-shadow: 0px 8px 5px #00000036;
+    border-radius: 5px ;
+}
+.NavbarWrapper a {
+    margin-right: 60px ;
+    color:#000 ;
+    text-decoration: none ;
+    font-weight: 500 ;
+
+}

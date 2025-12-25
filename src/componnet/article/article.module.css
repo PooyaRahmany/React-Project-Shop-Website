@@ -1,0 +1,12 @@
+.articleWrapper {
+    width: 280px;
+    height: 400px ;
+    display: block ;
+    padding: 5px ;
+    border-radius: 5px;
+    box-shadow: 0px 8px 5px #bbb;
+}
+.articleWrapper img {
+    width: 280px ;
+    border-radius: 5px ;
+}
